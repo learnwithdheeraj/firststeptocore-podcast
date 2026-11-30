@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 10:44:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:54:06 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,70 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>Why Your GPU is 98 Percent Idle During AI</title>
+      <description>LLM inference performance is often misunderstood as a raw computation challenge, but the reality is dictated by the physics of memory bandwidth. In this deep dive, we explore why high-end GPUs sit idle while waiting for data transfers and how the Key-Value cache manages the autoregressive bottleneck. Learn why quantization and speculative decoding are the true keys to unlocking production-grade token latency.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment: The Compute-Bound Illusion
+1:51 Under the Hood: The KV-Cache and HBM Bandwidth
+3:42 Real Production Systems: PagedAttention and Scaling
+5:29 Distinguished Habits: Quantization and Speculative Decoding
+7:14 The Lasting Mental Model: Designing for the Bottleneck
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>LLM inference performance is often misunderstood as a raw computation challenge, but the reality is dictated by the physics of memory bandwidth. In this deep dive, we explore why high-end GPUs sit idle while waiting for data transfers and how the Key-Value cache manages the autoregressive bottleneck. Learn why quantization and speculative decoding are the true keys to unlocking production-grade token latency.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment: The Compute-Bound Illusion
+1:51 Under the Hood: The KV-Cache and HBM Bandwidth
+3:42 Real Production Systems: PagedAttention and Scaling
+5:29 Distinguished Habits: Quantization and Speculative Decoding
+7:14 The Lasting Mental Model: Designing for the Bottleneck
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band/yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band.mp3" length="8471760" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band</guid>
+      <pubDate>Mon, 30 Nov 2026 10:54:06 +0000</pubDate>
+      <itunes:duration>08:49</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>How Databases Survive Power Loss: Under the Silicon</title>
       <description>Explore the hidden mechanics of database durability, from Write-Ahead Logging to the physical capacitors on an NVMe drive. We analyze why a success signal in your code does not guarantee that data is safely stored on the physical media. Learn how Distinguished Engineers reason about the volatile window between system RAM and non-volatile NAND flash.

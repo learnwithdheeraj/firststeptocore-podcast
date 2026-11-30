@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 3,
+    "guid": "yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band",
+    "title": "Why Your GPU is 98 Percent Idle During AI",
+    "description": "LLM inference performance is often misunderstood as a raw computation challenge, but the reality is dictated by the physics of memory bandwidth. In this deep dive, we explore why high-end GPUs sit idle while waiting for data transfers and how the Key-Value cache manages the autoregressive bottleneck. Learn why quantization and speculative decoding are the true keys to unlocking production-grade token latency.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Everyday Engineering Moment: The Compute-Bound Illusion\n1:51 Under the Hood: The KV-Cache and HBM Bandwidth\n3:42 Real Production Systems: PagedAttention and Scaling\n5:29 Distinguished Habits: Quantization and Speculative Decoding\n7:14 The Lasting Mental Model: Designing for the Bottleneck\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band/yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band.mp3",
+    "byte_length": 8471760,
+    "duration_s": 529,
+    "pub_date": "Mon, 30 Nov 2026 10:54:06 +0000"
+  },
+  {
     "episode_number": 2,
     "guid": "yt_2026-11-27_how_modern_databases_survive_power_loss_wa",
     "title": "How Databases Survive Power Loss: Under the Silicon",
