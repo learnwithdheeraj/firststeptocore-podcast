@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 4,
+    "guid": "yt_2026-12-02_under_android_s_hood_how_art_baseline_prof",
+    "title": "The 8.33ms Trap: How Android Hits 120Hz",
+    "description": "Discover the hidden engineering mechanics behind Android's 120 Hertz performance budget and how the Android Runtime avoids the interpretation tax. We dive deep into Baseline Profiles, the Jetpack Compose Slot Table, and the Choreographer pipeline to reveal how world-class apps maintain fluid 8.33 millisecond frame times. Learn the architectural habits that distinguished engineers use to optimize the path from Kotlin code to silicon.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The 8.33ms Wall: Why Smoothness is a Physics Problem\n2:05 Under the Hood: ART and the Baseline Profile Solution\n4:06 The Compose Engine: Slot Tables and Positional Memoization\n6:05 Architectural Habits: Reasoning Like a Principal Engineer\n8:05 The Lasting Mental Model: UI as a Function of Synchronized State\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-02_under_android_s_hood_how_art_baseline_prof/yt_2026-12-02_under_android_s_hood_how_art_baseline_prof.mp3",
+    "byte_length": 9399630,
+    "duration_s": 587,
+    "pub_date": "Wed, 02 Dec 2026 10:48:21 +0000"
+  },
+  {
     "episode_number": 3,
     "guid": "yt_2026-11-30_inside_llm_inference_why_kv_cache_hbm_band",
     "title": "Why Your GPU is 98 Percent Idle During AI",
