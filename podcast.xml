@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 10:48:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:48:02 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,74 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>Android ART Internals: The First 200ms of App Launch (Part 1/8)</title>
+      <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 1/8)
+
+In Part 1 of our 8-part series, we deconstruct the Android Runtime (ART) to see exactly what happens between your finger touching the screen and the first frame appearing. Learn why the Zygote process is the unsung hero of mobile performance and how the kernel manages the transition from cold bytecode to native execution. We explore the critical 200ms window where performance is won or lost before a single line of your Activity code even runs.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Illusion of Instant: The Human-Silicon Gap
+2:02 Under the Hood: From Bytecode to Machine Code
+4:06 Production Reality: The Cold Start Tax
+6:11 Distinguished Habits: Reasoning About Runtime
+8:09 The Lasting Mental Model: The Relay Race
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 1/8)
+
+In Part 1 of our 8-part series, we deconstruct the Android Runtime (ART) to see exactly what happens between your finger touching the screen and the first frame appearing. Learn why the Zygote process is the unsung hero of mobile performance and how the kernel manages the transition from cold bytecode to native execution. We explore the critical 200ms window where performance is won or lost before a single line of your Activity code even runs.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Illusion of Instant: The Human-Silicon Gap
+2:02 Under the Hood: From Bytecode to Machine Code
+4:06 Production Reality: The Cold Start Tax
+6:11 Distinguished Habits: Reasoning About Runtime
+8:09 The Lasting Mental Model: The Relay Race
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-04_part_1_8_inside_android_art_what_happens_i/yt_2026-12-04_part_1_8_inside_android_art_what_happens_i.mp3" length="9673393" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-04_part_1_8_inside_android_art_what_happens_i</guid>
+      <pubDate>Fri, 04 Dec 2026 10:48:02 +0000</pubDate>
+      <itunes:duration>10:05</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The 8.33ms Trap: How Android Hits 120Hz</title>
       <description>Discover the hidden engineering mechanics behind Android&#x27;s 120 Hertz performance budget and how the Android Runtime avoids the interpretation tax. We dive deep into Baseline Profiles, the Jetpack Compose Slot Table, and the Choreographer pipeline to reveal how world-class apps maintain fluid 8.33 millisecond frame times. Learn the architectural habits that distinguished engineers use to optimize the path from Kotlin code to silicon.

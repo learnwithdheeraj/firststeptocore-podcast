@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 5,
+    "guid": "yt_2026-12-04_part_1_8_inside_android_art_what_happens_i",
+    "title": "Android ART Internals: The First 200ms of App Launch (Part 1/8)",
+    "description": "Series: Android & Kotlin Under the Hood \u2014 8-Part Course (Part 1/8)\n\nIn Part 1 of our 8-part series, we deconstruct the Android Runtime (ART) to see exactly what happens between your finger touching the screen and the first frame appearing. Learn why the Zygote process is the unsung hero of mobile performance and how the kernel manages the transition from cold bytecode to native execution. We explore the critical 200ms window where performance is won or lost before a single line of your Activity code even runs.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Illusion of Instant: The Human-Silicon Gap\n2:02 Under the Hood: From Bytecode to Machine Code\n4:06 Production Reality: The Cold Start Tax\n6:11 Distinguished Habits: Reasoning About Runtime\n8:09 The Lasting Mental Model: The Relay Race\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-04_part_1_8_inside_android_art_what_happens_i/yt_2026-12-04_part_1_8_inside_android_art_what_happens_i.mp3",
+    "byte_length": 9673393,
+    "duration_s": 605,
+    "pub_date": "Fri, 04 Dec 2026 10:48:02 +0000"
+  },
+  {
     "episode_number": 4,
     "guid": "yt_2026-12-02_under_android_s_hood_how_art_baseline_prof",
     "title": "The 8.33ms Trap: How Android Hits 120Hz",
