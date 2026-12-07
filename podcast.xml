@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 10:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:48:24 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,70 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>The Syscall Trap: Why Your Linux I/O is Throttled</title>
+      <description>In high-throughput systems, the boundary between user-space and kernel-space is no longer a bridge—it is a bottleneck. This deep-dive explores how iouring and eBPF eliminate the Syscall Trap by using shared memory rings and programmable kernel logic. Learn why standard asynchronous I/O fails under pressure and how to architect for 10 million plus operations per second on a single core.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment
+2:20 Under the Hood — The Ring Buffer and Kernel Bypass
+4:39 Why It Matters in Real Production Systems
+6:46 3 Calm Architectural Habits Distinguished Engineers Use
+8:49 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>In high-throughput systems, the boundary between user-space and kernel-space is no longer a bridge—it is a bottleneck. This deep-dive explores how iouring and eBPF eliminate the Syscall Trap by using shared memory rings and programmable kernel logic. Learn why standard asynchronous I/O fails under pressure and how to architect for 10 million plus operations per second on a single core.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment
+2:20 Under the Hood — The Ring Buffer and Kernel Bypass
+4:39 Why It Matters in Real Production Systems
+6:46 3 Calm Architectural Habits Distinguished Engineers Use
+8:49 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove/yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove.mp3" length="10248505" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove</guid>
+      <pubDate>Mon, 07 Dec 2026 12:48:24 +0000</pubDate>
+      <itunes:duration>10:40</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Android ART Internals: The First 200ms of App Launch (Part 1/8)</title>
       <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 1/8)

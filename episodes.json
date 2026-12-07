@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 6,
+    "guid": "yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove",
+    "title": "The Syscall Trap: Why Your Linux I/O is Throttled",
+    "description": "In high-throughput systems, the boundary between user-space and kernel-space is no longer a bridge\u2014it is a bottleneck. This deep-dive explores how iouring and eBPF eliminate the Syscall Trap by using shared memory rings and programmable kernel logic. Learn why standard asynchronous I/O fails under pressure and how to architect for 10 million plus operations per second on a single core.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Everyday Engineering Moment\n2:20 Under the Hood \u2014 The Ring Buffer and Kernel Bypass\n4:39 Why It Matters in Real Production Systems\n6:46 3 Calm Architectural Habits Distinguished Engineers Use\n8:49 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove/yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove.mp3",
+    "byte_length": 10248505,
+    "duration_s": 640,
+    "pub_date": "Mon, 07 Dec 2026 12:48:24 +0000"
+  },
+  {
     "episode_number": 5,
     "guid": "yt_2026-12-04_part_1_8_inside_android_art_what_happens_i",
     "title": "Android ART Internals: The First 200ms of App Launch (Part 1/8)",
