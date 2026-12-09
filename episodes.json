@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 7,
+    "guid": "yt_2026-12-09_inside_http_3_quic_rfc_9000_killing_tcp_he",
+    "title": "RFC 9000: How QUIC Kills p99 Tail Latency",
+    "description": "Explore the architectural shift from TCP to QUIC and how it eliminates Head-of-Line blocking to solve p99 tail latency. We dive into the kernel-level differences between stream-based and packet-based delivery. Learn why moving reliability to the application layer is the secret to modern high-performance distributed systems.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Everyday Engineering Moment\n2:18 Under the Hood \u2014 What the Silicon Actually Does\n4:45 Why It Matters in Real Production Systems\n7:14 3 Calm Architectural Habits Distinguished Engineers Use\n9:32 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-09_inside_http_3_quic_rfc_9000_killing_tcp_he/yt_2026-12-09_inside_http_3_quic_rfc_9000_killing_tcp_he.mp3",
+    "byte_length": 11136668,
+    "duration_s": 696,
+    "pub_date": "Wed, 09 Dec 2026 10:58:54 +0000"
+  },
+  {
     "episode_number": 6,
     "guid": "yt_2026-12-07_how_linux_io_uring_ebpf_reduce_syscall_ove",
     "title": "The Syscall Trap: Why Your Linux I/O is Throttled",
