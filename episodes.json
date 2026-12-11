@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 8,
+    "guid": "yt_2026-12-11_part_2_8_android_main_thread_looper_handle",
+    "title": "Android Main Thread Trap: Why One Block Freezes Everything (Part 2/8)",
+    "description": "Series: Android & Kotlin Under the Hood \u2014 8-Part Course (Part 2/8)\n\nIn Part 2 of our 8-part Android Internals series, we explore the high-stakes world of the Main Thread, Looper, and Handler. Learn why a single blocking call on the User Interface thread halts everything from touch inputs to 120 Hertz frame rendering. We dive deep into the Linux epoll mechanism and the Android Open Source Project MessageQueue to understand the architectural trade-offs of the single-threaded event loop.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Everyday Engineering Moment\n2:03 Under the Hood \u2014 What the OS Actually Does\n4:03 Why It Matters in Real Production Systems\n6:14 3 Calm Architectural Habits\n8:20 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-11_part_2_8_android_main_thread_looper_handle/yt_2026-12-11_part_2_8_android_main_thread_looper_handle.mp3",
+    "byte_length": 9858549,
+    "duration_s": 616,
+    "pub_date": "Fri, 11 Dec 2026 10:58:13 +0000"
+  },
+  {
     "episode_number": 7,
     "guid": "yt_2026-12-09_inside_http_3_quic_rfc_9000_killing_tcp_he",
     "title": "RFC 9000: How QUIC Kills p99 Tail Latency",

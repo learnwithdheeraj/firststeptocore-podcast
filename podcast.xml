@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 10:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:58:13 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,74 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>Android Main Thread Trap: Why One Block Freezes Everything (Part 2/8)</title>
+      <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 2/8)
+
+In Part 2 of our 8-part Android Internals series, we explore the high-stakes world of the Main Thread, Looper, and Handler. Learn why a single blocking call on the User Interface thread halts everything from touch inputs to 120 Hertz frame rendering. We dive deep into the Linux epoll mechanism and the Android Open Source Project MessageQueue to understand the architectural trade-offs of the single-threaded event loop.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment
+2:03 Under the Hood — What the OS Actually Does
+4:03 Why It Matters in Real Production Systems
+6:14 3 Calm Architectural Habits
+8:20 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 2/8)
+
+In Part 2 of our 8-part Android Internals series, we explore the high-stakes world of the Main Thread, Looper, and Handler. Learn why a single blocking call on the User Interface thread halts everything from touch inputs to 120 Hertz frame rendering. We dive deep into the Linux epoll mechanism and the Android Open Source Project MessageQueue to understand the architectural trade-offs of the single-threaded event loop.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Everyday Engineering Moment
+2:03 Under the Hood — What the OS Actually Does
+4:03 Why It Matters in Real Production Systems
+6:14 3 Calm Architectural Habits
+8:20 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-11_part_2_8_android_main_thread_looper_handle/yt_2026-12-11_part_2_8_android_main_thread_looper_handle.mp3" length="9858549" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-11_part_2_8_android_main_thread_looper_handle</guid>
+      <pubDate>Fri, 11 Dec 2026 10:58:13 +0000</pubDate>
+      <itunes:duration>10:16</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>RFC 9000: How QUIC Kills p99 Tail Latency</title>
       <description>Explore the architectural shift from TCP to QUIC and how it eliminates Head-of-Line blocking to solve p99 tail latency. We dive into the kernel-level differences between stream-based and packet-based delivery. Learn why moving reliability to the application layer is the secret to modern high-performance distributed systems.
