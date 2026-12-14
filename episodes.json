@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 9,
+    "guid": "yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter",
+    "title": "The VRAM Bandwidth Trap: Why Your GPU is Stalling",
+    "description": "In this deep-dive into silicon internals, we explore why raw compute power often sits idle during Large Language Model inference. You will learn about the Memory Wall, the physical bottleneck where Video Random Access Memory bandwidth, not Trillions of Floating-point Operations per Second, determines your tokens-per-second. We examine the arithmetic intensity of transformers and how distinguished engineers optimize for data movement over raw calculation.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n0:00 The Teraflop Trap\n2:27 Under the Hood: The HBM Hierarchy\n4:50 Production Reality: The KV Cache Crisis\n7:19 3 Habits of Distinguished AI Engineers\n9:34 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter/yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter.mp3",
+    "byte_length": 11124547,
+    "duration_s": 695,
+    "pub_date": "Mon, 14 Dec 2026 10:59:27 +0000"
+  },
+  {
     "episode_number": 8,
     "guid": "yt_2026-12-11_part_2_8_android_main_thread_looper_handle",
     "title": "Android Main Thread Trap: Why One Block Freezes Everything (Part 2/8)",

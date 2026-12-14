@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 10:58:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:59:27 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,70 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>The VRAM Bandwidth Trap: Why Your GPU is Stalling</title>
+      <description>In this deep-dive into silicon internals, we explore why raw compute power often sits idle during Large Language Model inference. You will learn about the Memory Wall, the physical bottleneck where Video Random Access Memory bandwidth, not Trillions of Floating-point Operations per Second, determines your tokens-per-second. We examine the arithmetic intensity of transformers and how distinguished engineers optimize for data movement over raw calculation.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Teraflop Trap
+2:27 Under the Hood: The HBM Hierarchy
+4:50 Production Reality: The KV Cache Crisis
+7:19 3 Habits of Distinguished AI Engineers
+9:34 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>In this deep-dive into silicon internals, we explore why raw compute power often sits idle during Large Language Model inference. You will learn about the Memory Wall, the physical bottleneck where Video Random Access Memory bandwidth, not Trillions of Floating-point Operations per Second, determines your tokens-per-second. We examine the arithmetic intensity of transformers and how distinguished engineers optimize for data movement over raw calculation.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+0:00 The Teraflop Trap
+2:27 Under the Hood: The HBM Hierarchy
+4:50 Production Reality: The KV Cache Crisis
+7:19 3 Habits of Distinguished AI Engineers
+9:34 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter/yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter.mp3" length="11124547" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-14_the_memory_wall_why_vram_bandwidth_not_ter</guid>
+      <pubDate>Mon, 14 Dec 2026 10:59:27 +0000</pubDate>
+      <itunes:duration>11:35</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Android Main Thread Trap: Why One Block Freezes Everything (Part 2/8)</title>
       <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 2/8)
