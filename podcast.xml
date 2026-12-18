@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 11:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:01:27 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,74 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>The Suspension Trap: How Coroutines Actually Work</title>
+      <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 3/8)
+
+Demystify the magic of non-blocking concurrency by exploring the bytecode-level state machines that power Kotlin coroutines. We move beyond syntax to examine how the compiler transforms sequential code into heap-allocated continuation objects. Learn how to manage memory and thread scheduling to prevent production performance bottlenecks.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 The Suspension Paradox
+01:57 The Compiler&#x27;s Magic Trick
+04:05 Production Latency and Memory Walls
+06:12 3 Habits for Architectural Clarity
+08:09 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 3/8)
+
+Demystify the magic of non-blocking concurrency by exploring the bytecode-level state machines that power Kotlin coroutines. We move beyond syntax to examine how the compiler transforms sequential code into heap-allocated continuation objects. Learn how to manage memory and thread scheduling to prevent production performance bottlenecks.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 The Suspension Paradox
+01:57 The Compiler&#x27;s Magic Trick
+04:05 Production Latency and Memory Walls
+06:12 3 Habits for Architectural Clarity
+08:09 The Lasting Mental Model
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo/yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo.mp3" length="9718533" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo</guid>
+      <pubDate>Fri, 18 Dec 2026 11:01:27 +0000</pubDate>
+      <itunes:duration>10:07</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Single-Threaded Trap: Why V8 and Python are Multi-Threaded</title>
       <description>Most developers believe Node.js and Python are strictly single-threaded, but the reality under the silicon is far more complex. We dive into the V8 engine and CPython internals to reveal the hidden army of background threads handling garbage collection, Just-In-Time compilation, and kernel-level Input-Output. Learn how to stop fighting the Global Interpreter Lock and start leveraging the true architectural mechanics of modern runtimes.

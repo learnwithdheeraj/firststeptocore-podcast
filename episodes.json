@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 11,
+    "guid": "yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo",
+    "title": "The Suspension Trap: How Coroutines Actually Work",
+    "description": "Series: Android & Kotlin Under the Hood \u2014 8-Part Course (Part 3/8)\n\nDemystify the magic of non-blocking concurrency by exploring the bytecode-level state machines that power Kotlin coroutines. We move beyond syntax to examine how the compiler transforms sequential code into heap-allocated continuation objects. Learn how to manage memory and thread scheduling to prevent production performance bottlenecks.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n00:00 The Suspension Paradox\n01:57 The Compiler's Magic Trick\n04:05 Production Latency and Memory Walls\n06:12 3 Habits for Architectural Clarity\n08:09 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo/yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo.mp3",
+    "byte_length": 9718533,
+    "duration_s": 607,
+    "pub_date": "Fri, 18 Dec 2026 11:01:27 +0000"
+  },
+  {
     "episode_number": 10,
     "guid": "yt_2026-12-16_the_single_threaded_lie_why_v8_and_python",
     "title": "The Single-Threaded Trap: Why V8 and Python are Multi-Threaded",
