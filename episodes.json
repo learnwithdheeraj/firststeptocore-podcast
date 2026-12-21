@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 12,
+    "guid": "yt_2026-12-21_stop_ignoring_dns_how_50ms_lookups_are_kil",
+    "title": "The 50ms DNS Trap: Why Your App's P99 Latency is Spiking",
+    "description": "Most developers treat DNS as a utility that just works, but at scale, it becomes a primary source of 99th percentile tail latency. We go under the hood to explore how blocking library calls, search path overhead, and UDP-to-TCP truncation can add 50 milliseconds or more to a 1 millisecond request. Learn the architectural habits distinguished engineers use to move DNS out of the critical path.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n00:00 The Invisible 50ms Wall\n02:17 The Kernel and Libc Bottleneck\n04:44 Production Impact and Thundering Herds\n07:00 3 Habits of Distinguished Engineers\n09:00 The Lasting Mental Model\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-21_stop_ignoring_dns_how_50ms_lookups_are_kil/yt_2026-12-21_stop_ignoring_dns_how_50ms_lookups_are_kil.mp3",
+    "byte_length": 10415688,
+    "duration_s": 651,
+    "pub_date": "Mon, 21 Dec 2026 11:05:23 +0000"
+  },
+  {
     "episode_number": 11,
     "guid": "yt_2026-12-18_part_3_8_how_kotlin_coroutines_actually_wo",
     "title": "The Suspension Trap: How Coroutines Actually Work",
