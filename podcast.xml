@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 11:05:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:43:31 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,70 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>Why Linux Lies About Your RAM: The Overcommit Trap</title>
+      <description>Discover why your Linux applications can allocate more memory than your server physically possesses. This deep dive explores the mechanics of demand paging, the OOM Killer, and how to force the kernel to respect your physical hardware limits. Learn how to move from optimistic memory management to deterministic system performance.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 CH 01 · THE MALLOC ILLUSION
+00:30 CH 02 · DEMAND PAGING &amp; PAGE FAULTS
+01:03 CH 03 · COPY-ON-WRITE &amp; FORK
+01:35 CH 04 · OVERCOMMIT &amp; THE OOM KILLER
+02:11 CH 05 · MASTERING VIRTUAL MEMORY
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>Discover why your Linux applications can allocate more memory than your server physically possesses. This deep dive explores the mechanics of demand paging, the OOM Killer, and how to force the kernel to respect your physical hardware limits. Learn how to move from optimistic memory management to deterministic system performance.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 CH 01 · THE MALLOC ILLUSION
+00:30 CH 02 · DEMAND PAGING &amp; PAGE FAULTS
+01:03 CH 03 · COPY-ON-WRITE &amp; FORK
+01:35 CH 04 · OVERCOMMIT &amp; THE OOM KILLER
+02:11 CH 05 · MASTERING VIRTUAL MEMORY
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-23_the_ram_is_a_lie_how_demand_paging_and_ove/yt_2026-12-23_the_ram_is_a_lie_how_demand_paging_and_ove.mp3" length="2705595" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-23_the_ram_is_a_lie_how_demand_paging_and_ove</guid>
+      <pubDate>Wed, 23 Dec 2026 10:43:31 +0000</pubDate>
+      <itunes:duration>02:49</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The 50ms DNS Trap: Why Your App&#x27;s P99 Latency is Spiking</title>
       <description>Most developers treat DNS as a utility that just works, but at scale, it becomes a primary source of 99th percentile tail latency. We go under the hood to explore how blocking library calls, search path overhead, and UDP-to-TCP truncation can add 50 milliseconds or more to a 1 millisecond request. Learn the architectural habits distinguished engineers use to move DNS out of the critical path.
