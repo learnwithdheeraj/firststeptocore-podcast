@@ -8,7 +8,7 @@
     <link>https://topmate.io/firststeptocore</link>
     <language>en-us</language>
     <copyright>© 2026 FirstStepToCore</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 10:43:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:44:25 +0000</lastBuildDate>
     <atom:link href="https://learnwithdheeraj.github.io/firststeptocore-podcast/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Short, deeply researched 9-minute engineering audio documentaries unpacking Android/Kotlin &amp; iOS internals, Linux kernels, distributed systems, database storage engines, compilers, and on-device AI/NPUs. Grab the FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook at https://topmate.io/firststeptocore</description>
     <itunes:subtitle>Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPU internals.</itunes:subtitle>
@@ -31,6 +31,74 @@
       <itunes:category text="Courses" />
     </itunes:category>
     <itunes:category text="Science" />
+    <item>
+      <title>Why Your Compose UI Recomposes 10x More Than It Should</title>
+      <description>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 4/8)
+
+In Part 4 of our series, we dive deep into the Jetpack Compose compiler plugin to see how it transforms your Kotlin code into a high-performance state machine. We explore the hidden changed bitmask, the mechanics of the Slot Table, and why standard Kotlin Collections often trigger unnecessary UI lag. Learn the exact architectural habits that distinguish senior Android engineers from the rest by mastering stability and skippability.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 01 · THE 120HZ RECOMPOSITION SHOCK
+00:34 02 · THE COMPOSER &amp; SLOT TABLE
+01:12 03 · BITMASK MATH &amp; SMART SKIPPING
+01:49 04 · THE UNSTABLE INTERFACE TRAP
+02:34 05 · COMPILER METRICS &amp; STRONG SKIPPING
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</description>
+      <itunes:summary>Series: Android &amp; Kotlin Under the Hood — 8-Part Course (Part 4/8)
+
+In Part 4 of our series, we dive deep into the Jetpack Compose compiler plugin to see how it transforms your Kotlin code into a high-performance state machine. We explore the hidden changed bitmask, the mechanics of the Slot Table, and why standard Kotlin Collections often trigger unnecessary UI lag. Learn the exact architectural habits that distinguish senior Android engineers from the rest by mastering stability and skippability.
+
+FREE Under-the-Silicon Architecture Cheat Sheet &amp; Visual Systems Playbook:
+https://topmate.io/firststeptocore
+
+Listen on the Go (Audio Podcast):
+• Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ
+• YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y
+• Official Podcast Hub &amp; RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/
+
+Recommended Systems Engineering Books:
+• Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21
+• Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21
+• Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21
+(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)
+
+Chapters:
+00:00 01 · THE 120HZ RECOMPOSITION SHOCK
+00:34 02 · THE COMPOSER &amp; SLOT TABLE
+01:12 03 · BITMASK MATH &amp; SMART SKIPPING
+01:49 04 · THE UNSTABLE INTERFACE TRAP
+02:34 05 · COMPILER METRICS &amp; STRONG SKIPPING
+
+Subscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases &amp; AI/NPUs.
+For B2B DevTool Sponsorships &amp; Engineering Collaborations: firststeptocore@gmail.com
+
+#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore</itunes:summary>
+      <enclosure url="https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta/yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta.mp3" length="3062950" type="audio/mpeg" />
+      <guid isPermaLink="false">yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta</guid>
+      <pubDate>Fri, 25 Dec 2026 10:44:25 +0000</pubDate>
+      <itunes:duration>03:11</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Why Linux Lies About Your RAM: The Overcommit Trap</title>
       <description>Discover why your Linux applications can allocate more memory than your server physically possesses. This deep dive explores the mechanics of demand paging, the OOM Killer, and how to force the kernel to respect your physical hardware limits. Learn how to move from optimistic memory management to deterministic system performance.

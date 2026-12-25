@@ -1,5 +1,15 @@
 [
   {
+    "episode_number": 14,
+    "guid": "yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta",
+    "title": "Why Your Compose UI Recomposes 10x More Than It Should",
+    "description": "Series: Android & Kotlin Under the Hood \u2014 8-Part Course (Part 4/8)\n\nIn Part 4 of our series, we dive deep into the Jetpack Compose compiler plugin to see how it transforms your Kotlin code into a high-performance state machine. We explore the hidden changed bitmask, the mechanics of the Slot Table, and why standard Kotlin Collections often trigger unnecessary UI lag. Learn the exact architectural habits that distinguish senior Android engineers from the rest by mastering stability and skippability.\n\nFREE Under-the-Silicon Architecture Cheat Sheet & Visual Systems Playbook:\nhttps://topmate.io/firststeptocore\n\nListen on the Go (Audio Podcast):\n\u2022 Spotify: https://open.spotify.com/show/6M3XIm9Vjit0WX8f6PIvsJ\n\u2022 YouTube Music: https://music.youtube.com/playlist?list=PLHqVwkocHA1Y\n\u2022 Official Podcast Hub & RSS (Apple / Amazon Music): https://learnwithdheeraj.github.io/firststeptocore-podcast/\n\nRecommended Systems Engineering Books:\n\u2022 Designing Data-Intensive Applications (Martin Kleppmann): https://www.amazon.in/dp/9352135245?tag=quietlyknown-21\n\u2022 Systems Performance (Brendan Gregg): https://www.amazon.in/dp/0136820158?tag=quietlyknown-21\n\u2022 Database Internals (Alex Petrov): https://www.amazon.in/dp/9352139119?tag=quietlyknown-21\n(Disclosure: As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.)\n\nChapters:\n00:00 01 \u00b7 THE 120HZ RECOMPOSITION SHOCK\n00:34 02 \u00b7 THE COMPOSER & SLOT TABLE\n01:12 03 \u00b7 BITMASK MATH & SMART SKIPPING\n01:49 04 \u00b7 THE UNSTABLE INTERFACE TRAP\n02:34 05 \u00b7 COMPILER METRICS & STRONG SKIPPING\n\nSubscribe to @firststeptocore for daily Under-the-Silicon breakdowns across Android/Kotlin, Linux kernels, distributed systems, databases & AI/NPUs.\nFor B2B DevTool Sponsorships & Engineering Collaborations: firststeptocore@gmail.com\n\n#softwareengineering #systemdesign #computerarchitecture #androiddev #firststeptocore",
+    "audio_url": "https://github.com/learnwithdheeraj/firststeptocore-podcast/releases/download/yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta/yt_2026-12-25_part_4_8_jetpack_compose_recomposition_sta.mp3",
+    "byte_length": 3062950,
+    "duration_s": 191,
+    "pub_date": "Fri, 25 Dec 2026 10:44:25 +0000"
+  },
+  {
     "episode_number": 13,
     "guid": "yt_2026-12-23_the_ram_is_a_lie_how_demand_paging_and_ove",
     "title": "Why Linux Lies About Your RAM: The Overcommit Trap",
